@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="495" height="1400" viewBox="0 0 495 1400" fill="none" role="img" aria-labelledby="title desc">
   <title id="title">WakaTime Stats</title>
-  <desc id="desc">2,635 hrs 44 mins since Oct 13 2021: JavaScript 728 hrs 57 mins, TypeScript 511 hrs 48 mins, Markdown 328 hrs 56 mins, CSS 179 hrs 56 mins, HTML 137 hrs 22 mins, Other 113 hrs 49 mins, Python 98 hrs 2 mins, JSON 96 hrs 14 mins, C 74 hrs 11 mins, C++ 72 hrs 7 mins</desc>
+  <desc id="desc">2,636 hrs 30 mins since Oct 13 2021: JavaScript 728 hrs 57 mins, TypeScript 511 hrs 48 mins, Markdown 328 hrs 56 mins, CSS 179 hrs 56 mins, HTML 137 hrs 22 mins, Other 114 hrs 4 mins, Python 98 hrs 2 mins, JSON 96 hrs 14 mins, C 74 hrs 11 mins, C++ 72 hrs 38 mins</desc>
   <style>
     .header { font: 600 18px 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; fill: #009933; }
     .stat { font: 600 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; fill: #9f9f9f; }
@@ -12,18 +12,18 @@
   </style>
   <rect x="0.5" y="0.5" rx="4.5" width="494" height="1399" fill="#151515"/>
   <text x="25" y="35" class="header">WakaTime Stats</text>
-  <text class="small" x="25" y="58">2,635 hrs 44 mins · since Oct 13 2021</text>
+  <text class="small" x="25" y="58">2,636 hrs 30 mins · since Oct 13 2021</text>
   <g transform="translate(0, 75)">
     <g transform="translate(25, 0)">
       <text class="stat" y="12.5">JavaScript:</text>
       <rect x="110" y="4" width="220" height="8" rx="5" class="track"/>
-      <rect x="110" y="4" width="60.85" height="8" rx="5" class="fill"/>
+      <rect x="110" y="4" width="60.83" height="8" rx="5" class="fill"/>
       <text class="stat light" x="350" y="12.5">728 hrs 57 mins</text>
     </g>
     <g transform="translate(25, 25)">
       <text class="stat" y="12.5">TypeScript:</text>
       <rect x="110" y="4" width="220" height="8" rx="5" class="track"/>
-      <rect x="110" y="4" width="42.72" height="8" rx="5" class="fill"/>
+      <rect x="110" y="4" width="42.7" height="8" rx="5" class="fill"/>
       <text class="stat light" x="350" y="12.5">511 hrs 48 mins</text>
     </g>
     <g transform="translate(25, 50)">
@@ -35,7 +35,7 @@
     <g transform="translate(25, 75)">
       <text class="stat" y="12.5">CSS:</text>
       <rect x="110" y="4" width="220" height="8" rx="5" class="track"/>
-      <rect x="110" y="4" width="15.03" height="8" rx="5" class="fill"/>
+      <rect x="110" y="4" width="15" height="8" rx="5" class="fill"/>
       <text class="stat light" x="350" y="12.5">179 hrs 56 mins</text>
     </g>
     <g transform="translate(25, 100)">
@@ -47,8 +47,8 @@
     <g transform="translate(25, 125)">
       <text class="stat" y="12.5">Other:</text>
       <rect x="110" y="4" width="220" height="8" rx="5" class="track"/>
-      <rect x="110" y="4" width="9.5" height="8" rx="5" class="fill"/>
-      <text class="stat light" x="350" y="12.5">113 hrs 49 mins</text>
+      <rect x="110" y="4" width="9.53" height="8" rx="5" class="fill"/>
+      <text class="stat light" x="350" y="12.5">114 hrs 4 mins</text>
     </g>
     <g transform="translate(25, 150)">
       <text class="stat" y="12.5">Python:</text>
@@ -71,8 +71,8 @@
     <g transform="translate(25, 225)">
       <text class="stat" y="12.5">C++:</text>
       <rect x="110" y="4" width="220" height="8" rx="5" class="track"/>
-      <rect x="110" y="4" width="6.03" height="8" rx="5" class="fill"/>
-      <text class="stat light" x="350" y="12.5">72 hrs 7 mins</text>
+      <rect x="110" y="4" width="6.07" height="8" rx="5" class="fill"/>
+      <text class="stat light" x="350" y="12.5">72 hrs 38 mins</text>
     </g>
     <g transform="translate(25, 250)">
       <text class="stat" y="12.5">JSX:</text>
