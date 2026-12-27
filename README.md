@@ -125,13 +125,13 @@ ENTRYPOINT ["/orders-api"]
 <!--START_SECTION:waka-->
 
 ```txt
-From: 25 November 2026 - To: 25 December 2026
+From: 26 November 2026 - To: 26 December 2026
 
-Other           5 hrs 24 mins         ██████████░░░░░░░░░░░░░░░   40.44 %
-Python          2 hrs 39 mins         █████░░░░░░░░░░░░░░░░░░░░   19.88 %
-Markdown        1 hr 49 mins          ███▒░░░░░░░░░░░░░░░░░░░░░   13.68 %
-MQL             1 hr 9 mins           ██▒░░░░░░░░░░░░░░░░░░░░░░   08.67 %
-Bash            1 hr                  ██░░░░░░░░░░░░░░░░░░░░░░░   07.49 %
+Other           3 hrs 12 mins         ████████████▓░░░░░░░░░░░░   50.20 %
+MQL             50 mins               ███▒░░░░░░░░░░░░░░░░░░░░░   13.25 %
+Markdown        49 mins               ███▒░░░░░░░░░░░░░░░░░░░░░   12.97 %
+C++             30 mins               ██░░░░░░░░░░░░░░░░░░░░░░░   07.89 %
+Text            23 mins               █▓░░░░░░░░░░░░░░░░░░░░░░░   06.21 %
 ```
 
 <!--END_SECTION:waka-->
