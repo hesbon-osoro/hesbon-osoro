@@ -125,7 +125,7 @@ ENTRYPOINT ["/orders-api"]
 <!--START_SECTION:waka-->
 
 ```txt
-From: 01 December 2026 - To: 31 December 2026
+From: 02 December 2026 - To: 01 January 2027
 
 Text            31 mins               █████████░░░░░░░░░░░░░░░░   35.52 %
 C++             30 mins               ████████▒░░░░░░░░░░░░░░░░   33.68 %
